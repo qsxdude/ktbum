@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О БЭМ - Подробнее</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">БЭМ</div>
+            <nav class="header__nav">
+                <a href="index.html" class="header__link">Главная</a>
+                <a href="about.html" class="header__link header__link--active">О нас</a>
+                <a href="contact.html" class="header__link">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="section">
+            <div class="container">
+                <h1 class="container__title">Подробнее о БЭМ</h1>
+                <p class="container__subtitle">Почему это важно для веб-разработки?</p>
+                
+                <div class="card" style="width: auto; max-width: 800px;">
+                    <p class="card__text" style="font-size: 16px;">
+                        БЭМ (Блок, Элемент, Модификатор) — это подход к именованию классов CSS, 
+                        который делает код понятным, предсказуемым и лёгким для поддержки. 
+                        Он решает проблему конфликтов имён и упрощает командную разработку.
+                    </p>
+                </div>
+
+                <div style="margin-top: 40px;">
+                    <div class="card">
+                        <h3 class="card__title">Правила именования</h3>
+                        <p class="card__text">block__element--modifier</p>
+                    </div>
+                    <div class="card">
+                        <h3 class="card__title">Примеры</h3>
+                        <p class="card__text">header__logo, button--large, menu__item--active</p>
+                    </div>
+                    <div class="card">
+                        <h3 class="card__title">Инструменты</h3>
+                        <p class="card__text">БЭМ работает с любыми препроцессорами (SCSS, LESS)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__text">© 2026 БЭМ-методология</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

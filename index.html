@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>БЭМ - Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">БЭМ</div>
+            <nav class="header__nav">
+                <a href="index.html" class="header__link header__link--active">Главная</a>
+                <a href="about.html" class="header__link">О нас</a>
+                <a href="contact.html" class="header__link">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- Экран 1: Введение -->
+        <section class="section">
+            <div class="container">
+                <h1 class="container__title">БЭМ-методология</h1>
+                <p class="container__subtitle">Блок, Элемент, Модификатор</p>
+                <p class="container__text">
+                    БЭМ — это методология разработки веб-интерфейсов, которая помогает создавать 
+                    масштабируемые и поддерживаемые проекты. Она разделяет интерфейс на независимые блоки.
+                </p>
+                <a href="about.html" class="button button--large">Узнать больше</a>
+            </div>
+        </section>
+
+        <!-- Экран 2: Основные принципы БЭМ -->
+        <section class="section">
+            <div class="container">
+                <h2 class="container__title">Основные понятия</h2>
+                <div>
+                    <div class="card">
+                        <h3 class="card__title">Блок</h3>
+                        <p class="card__text">Самостоятельный компонент. Пример: header, menu, button.</p>
+                    </div>
+                    <div class="card">
+                        <h3 class="card__title">Элемент</h3>
+                        <p class="card__text">Часть блока. Обозначается __ . Пример: menu__item.</p>
+                    </div>
+                    <div class="card">
+                        <h3 class="card__title">Модификатор</h3>
+                        <p class="card__text">Определяет состояние или внешний вид. Обозначается -- .</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Экран 3: История и преимущества -->
+        <section class="section">
+            <div class="container">
+                <h2 class="container__title">История создания</h2>
+                <p class="container__text">
+                    БЭМ была разработана в компании Яндекс для внутренних проектов. 
+                    Со временем методология стала открытой и получила широкое распространение 
+                    по всему миру благодаря своей простоте и эффективности.
+                </p>
+                <div style="margin-top: 40px;">
+                    <div class="card">
+                        <h3 class="card__title">Переиспользование</h3>
+                        <p class="card__text">Блоки можно использовать повторно в любом месте проекта.</p>
+                    </div>
+                    <div class="card">
+                        <h3 class="card__title">Независимость</h3>
+                        <p class="card__text">Блоки не зависят друг от друга — легко вносить правки.</p>
+                    </div>
+                    <div class="card">
+                        <h3 class="card__title">Командная работа</h3>
+                        <p class="card__text">Чёткая структура позволяет работать нескольким разработчикам.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__text">© 2026 БЭМ-методология</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

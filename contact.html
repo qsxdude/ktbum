@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - БЭМ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">БЭМ</div>
+            <nav class="header__nav">
+                <a href="index.html" class="header__link">Главная</a>
+                <a href="about.html" class="header__link">О нас</a>
+                <a href="contact.html" class="header__link header__link--active">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="section">
+            <div class="container">
+                <h1 class="container__title">Контакты</h1>
+                <div style="display: flex; gap: 40px; flex-wrap: wrap; justify-content: center;">
+                    
+                    <div class="contact-info">
+                        <h2 class="card__title">Свяжитесь с нами</h2>
+                        <div class="contact-info__item">Телефон: +7 (999) 999-99-99</div>
+                        <div class="contact-info__item">Email: info@bem-methodology.ru</div>
+                    </div>
+
+                    <form class="form">
+                        <h2 class="card__title">Написать сообщение</h2>
+                        <div class="form__group">
+                            <label class="form__label">Имя</label>
+                            <input type="text" class="form__input" placeholder="Введите ваше имя" required>
+                        </div>
+                        <div class="form__group">
+                            <label class="form__label">Email</label>
+                            <input type="email" class="form__input" placeholder="example@mail.ru" required>
+                        </div>
+                        <div class="form__group">
+                            <label class="form__label">Сообщение</label>
+                            <textarea class="form__textarea" rows="5" placeholder="Ваш вопрос по БЭМ" required></textarea>
+                        </div>
+                        <button type="submit" class="button">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__text">© 2026 БЭМ-методология</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
